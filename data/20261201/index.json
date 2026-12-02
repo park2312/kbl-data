@@ -1,0 +1,83 @@
+[
+  {
+    "gmkey": "S50G01N10",
+    "home": "DB",
+    "away": "소노",
+    "start": "1200",
+    "player_stat_file": "data/20261201/S50G01N10_player-stat.json",
+    "match_chart_file": "data/20261201/S50G01N10_match-chart.json",
+    "shot_log_file": "data/20261201/S50G01N10_shot-log.json",
+    "shot_attempt_count": 130,
+    "merged_shots_file": "data/20261201/S50G01N10_shots-merged.json",
+    "merged_shot_count": 130,
+    "shot_merge_issues_file": "data/20261201/S50G01N10_shot-merge-issues.json",
+    "shot_merge_issue_count": 0,
+    "text_cast_file": "data/20261201/S50G01N10_text-cast.json",
+    "text_cast_quarter_files": {
+      "Q1": "data/20261201/S50G01N10_text-cast_Q1.json",
+      "Q2": "data/20261201/S50G01N10_text-cast_Q2.json",
+      "Q3": "data/20261201/S50G01N10_text-cast_Q3.json",
+      "Q4": "data/20261201/S50G01N10_text-cast_Q4.json"
+    },
+    "lineup_stints_file": "data/20261201/S50G01N10_lineup-stints.json",
+    "lineup_stint_count": 29,
+    "lineup_issues_file": "data/20261201/S50G01N10_lineup-issues.json",
+    "lineup_issue_count": 0,
+    "unknown_events_file": "data/20261201/S50G01N10_unknown-events.json",
+    "unknown_event_count": 0
+  },
+  {
+    "gmkey": "S50G01N11",
+    "home": "정관장",
+    "away": "상무",
+    "start": "1400",
+    "player_stat_file": "data/20261201/S50G01N11_player-stat.json",
+    "match_chart_file": "data/20261201/S50G01N11_match-chart.json",
+    "shot_log_file": "data/20261201/S50G01N11_shot-log.json",
+    "shot_attempt_count": 134,
+    "merged_shots_file": "data/20261201/S50G01N11_shots-merged.json",
+    "merged_shot_count": 134,
+    "shot_merge_issues_file": "data/20261201/S50G01N11_shot-merge-issues.json",
+    "shot_merge_issue_count": 0,
+    "text_cast_file": "data/20261201/S50G01N11_text-cast.json",
+    "text_cast_quarter_files": {
+      "Q1": "data/20261201/S50G01N11_text-cast_Q1.json",
+      "Q2": "data/20261201/S50G01N11_text-cast_Q2.json",
+      "Q3": "data/20261201/S50G01N11_text-cast_Q3.json",
+      "Q4": "data/20261201/S50G01N11_text-cast_Q4.json"
+    },
+    "lineup_stints_file": "data/20261201/S50G01N11_lineup-stints.json",
+    "lineup_stint_count": 25,
+    "lineup_issues_file": "data/20261201/S50G01N11_lineup-issues.json",
+    "lineup_issue_count": 0,
+    "unknown_events_file": "data/20261201/S50G01N11_unknown-events.json",
+    "unknown_event_count": 0
+  },
+  {
+    "gmkey": "S50G01N12",
+    "home": "LG",
+    "away": "SK",
+    "start": "1600",
+    "player_stat_file": "data/20261201/S50G01N12_player-stat.json",
+    "match_chart_file": "data/20261201/S50G01N12_match-chart.json",
+    "shot_log_file": "data/20261201/S50G01N12_shot-log.json",
+    "shot_attempt_count": 116,
+    "merged_shots_file": "data/20261201/S50G01N12_shots-merged.json",
+    "merged_shot_count": 116,
+    "shot_merge_issues_file": "data/20261201/S50G01N12_shot-merge-issues.json",
+    "shot_merge_issue_count": 0,
+    "text_cast_file": "data/20261201/S50G01N12_text-cast.json",
+    "text_cast_quarter_files": {
+      "Q1": "data/20261201/S50G01N12_text-cast_Q1.json",
+      "Q2": "data/20261201/S50G01N12_text-cast_Q2.json",
+      "Q3": "data/20261201/S50G01N12_text-cast_Q3.json",
+      "Q4": "data/20261201/S50G01N12_text-cast_Q4.json"
+    },
+    "lineup_stints_file": "data/20261201/S50G01N12_lineup-stints.json",
+    "lineup_stint_count": 23,
+    "lineup_issues_file": "data/20261201/S50G01N12_lineup-issues.json",
+    "lineup_issue_count": 0,
+    "unknown_events_file": "data/20261201/S50G01N12_unknown-events.json",
+    "unknown_event_count": 0
+  }
+]
