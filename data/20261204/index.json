@@ -1,0 +1,56 @@
+[
+  {
+    "gmkey": "S49G01N80",
+    "home": "부산 KCC",
+    "away": "서울 삼성",
+    "start": "1900",
+    "player_stat_file": "data/20261204/S49G01N80_player-stat.json",
+    "match_chart_file": "data/20261204/S49G01N80_match-chart.json",
+    "shot_log_file": "data/20261204/S49G01N80_shot-log.json",
+    "shot_attempt_count": 147,
+    "merged_shots_file": "data/20261204/S49G01N80_shots-merged.json",
+    "merged_shot_count": 147,
+    "shot_merge_issues_file": "data/20261204/S49G01N80_shot-merge-issues.json",
+    "shot_merge_issue_count": 0,
+    "text_cast_file": "data/20261204/S49G01N80_text-cast.json",
+    "text_cast_quarter_files": {
+      "Q1": "data/20261204/S49G01N80_text-cast_Q1.json",
+      "Q2": "data/20261204/S49G01N80_text-cast_Q2.json",
+      "Q3": "data/20261204/S49G01N80_text-cast_Q3.json",
+      "Q4": "data/20261204/S49G01N80_text-cast_Q4.json"
+    },
+    "lineup_stints_file": "data/20261204/S49G01N80_lineup-stints.json",
+    "lineup_stint_count": 21,
+    "lineup_issues_file": "data/20261204/S49G01N80_lineup-issues.json",
+    "lineup_issue_count": 0,
+    "unknown_events_file": "data/20261204/S49G01N80_unknown-events.json",
+    "unknown_event_count": 0
+  },
+  {
+    "gmkey": "S49G01N81",
+    "home": "수원 KT",
+    "away": "울산 현대모비스",
+    "start": "1900",
+    "player_stat_file": "data/20261204/S49G01N81_player-stat.json",
+    "match_chart_file": "data/20261204/S49G01N81_match-chart.json",
+    "shot_log_file": "data/20261204/S49G01N81_shot-log.json",
+    "shot_attempt_count": 139,
+    "merged_shots_file": "data/20261204/S49G01N81_shots-merged.json",
+    "merged_shot_count": 139,
+    "shot_merge_issues_file": "data/20261204/S49G01N81_shot-merge-issues.json",
+    "shot_merge_issue_count": 0,
+    "text_cast_file": "data/20261204/S49G01N81_text-cast.json",
+    "text_cast_quarter_files": {
+      "Q1": "data/20261204/S49G01N81_text-cast_Q1.json",
+      "Q2": "data/20261204/S49G01N81_text-cast_Q2.json",
+      "Q3": "data/20261204/S49G01N81_text-cast_Q3.json",
+      "Q4": "data/20261204/S49G01N81_text-cast_Q4.json"
+    },
+    "lineup_stints_file": "data/20261204/S49G01N81_lineup-stints.json",
+    "lineup_stint_count": 30,
+    "lineup_issues_file": "data/20261204/S49G01N81_lineup-issues.json",
+    "lineup_issue_count": 0,
+    "unknown_events_file": "data/20261204/S49G01N81_unknown-events.json",
+    "unknown_event_count": 0
+  }
+]
