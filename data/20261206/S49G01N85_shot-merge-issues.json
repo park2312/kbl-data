@@ -1,0 +1,58 @@
+[
+  {
+    "tcode": "06",
+    "pname": "문정현",
+    "q": "EQ1",
+    "pbp_attempts": 0,
+    "chart_attempts": 1
+  },
+  {
+    "tcode": "06",
+    "pname": "미구엘 옥존",
+    "q": "EQ1",
+    "pbp_attempts": 0,
+    "chart_attempts": 4
+  },
+  {
+    "tcode": "06",
+    "pname": "전성현",
+    "q": "EQ1",
+    "pbp_attempts": 0,
+    "chart_attempts": 1
+  },
+  {
+    "tcode": "06",
+    "pname": "정창영",
+    "q": "EQ1",
+    "pbp_attempts": 0,
+    "chart_attempts": 1
+  },
+  {
+    "tcode": "60",
+    "pname": "김동현",
+    "q": "EQ1",
+    "pbp_attempts": 0,
+    "chart_attempts": 1
+  },
+  {
+    "tcode": "60",
+    "pname": "숀 롱",
+    "q": "EQ1",
+    "pbp_attempts": 0,
+    "chart_attempts": 1
+  },
+  {
+    "tcode": "60",
+    "pname": "허웅",
+    "q": "EQ1",
+    "pbp_attempts": 0,
+    "chart_attempts": 3
+  },
+  {
+    "tcode": "60",
+    "pname": "허훈",
+    "q": "EQ1",
+    "pbp_attempts": 0,
+    "chart_attempts": 2
+  }
+]
