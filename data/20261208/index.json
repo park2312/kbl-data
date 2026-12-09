@@ -1,0 +1,83 @@
+[
+  {
+    "gmkey": "S50G01N16",
+    "home": "KCC",
+    "away": "상무",
+    "start": "1300",
+    "player_stat_file": "data/20261208/S50G01N16_player-stat.json",
+    "match_chart_file": "data/20261208/S50G01N16_match-chart.json",
+    "shot_log_file": "data/20261208/S50G01N16_shot-log.json",
+    "shot_attempt_count": 136,
+    "merged_shots_file": "data/20261208/S50G01N16_shots-merged.json",
+    "merged_shot_count": 136,
+    "shot_merge_issues_file": "data/20261208/S50G01N16_shot-merge-issues.json",
+    "shot_merge_issue_count": 0,
+    "text_cast_file": "data/20261208/S50G01N16_text-cast.json",
+    "text_cast_quarter_files": {
+      "Q1": "data/20261208/S50G01N16_text-cast_Q1.json",
+      "Q2": "data/20261208/S50G01N16_text-cast_Q2.json",
+      "Q3": "data/20261208/S50G01N16_text-cast_Q3.json",
+      "Q4": "data/20261208/S50G01N16_text-cast_Q4.json"
+    },
+    "lineup_stints_file": "data/20261208/S50G01N16_lineup-stints.json",
+    "lineup_stint_count": 26,
+    "lineup_issues_file": "data/20261208/S50G01N16_lineup-issues.json",
+    "lineup_issue_count": 0,
+    "unknown_events_file": "data/20261208/S50G01N16_unknown-events.json",
+    "unknown_event_count": 0
+  },
+  {
+    "gmkey": "S50G01N17",
+    "home": "KT",
+    "away": "한국가스공사",
+    "start": "1500",
+    "player_stat_file": "data/20261208/S50G01N17_player-stat.json",
+    "match_chart_file": "data/20261208/S50G01N17_match-chart.json",
+    "shot_log_file": "data/20261208/S50G01N17_shot-log.json",
+    "shot_attempt_count": 122,
+    "merged_shots_file": "data/20261208/S50G01N17_shots-merged.json",
+    "merged_shot_count": 122,
+    "shot_merge_issues_file": "data/20261208/S50G01N17_shot-merge-issues.json",
+    "shot_merge_issue_count": 0,
+    "text_cast_file": "data/20261208/S50G01N17_text-cast.json",
+    "text_cast_quarter_files": {
+      "Q1": "data/20261208/S50G01N17_text-cast_Q1.json",
+      "Q2": "data/20261208/S50G01N17_text-cast_Q2.json",
+      "Q3": "data/20261208/S50G01N17_text-cast_Q3.json",
+      "Q4": "data/20261208/S50G01N17_text-cast_Q4.json"
+    },
+    "lineup_stints_file": "data/20261208/S50G01N17_lineup-stints.json",
+    "lineup_stint_count": 27,
+    "lineup_issues_file": "data/20261208/S50G01N17_lineup-issues.json",
+    "lineup_issue_count": 0,
+    "unknown_events_file": "data/20261208/S50G01N17_unknown-events.json",
+    "unknown_event_count": 0
+  },
+  {
+    "gmkey": "S49G01N89",
+    "home": "안양 정관장",
+    "away": "울산 현대모비스",
+    "start": "1900",
+    "player_stat_file": "data/20261208/S49G01N89_player-stat.json",
+    "match_chart_file": "data/20261208/S49G01N89_match-chart.json",
+    "shot_log_file": "data/20261208/S49G01N89_shot-log.json",
+    "shot_attempt_count": 126,
+    "merged_shots_file": "data/20261208/S49G01N89_shots-merged.json",
+    "merged_shot_count": 126,
+    "shot_merge_issues_file": "data/20261208/S49G01N89_shot-merge-issues.json",
+    "shot_merge_issue_count": 0,
+    "text_cast_file": "data/20261208/S49G01N89_text-cast.json",
+    "text_cast_quarter_files": {
+      "Q1": "data/20261208/S49G01N89_text-cast_Q1.json",
+      "Q2": "data/20261208/S49G01N89_text-cast_Q2.json",
+      "Q3": "data/20261208/S49G01N89_text-cast_Q3.json",
+      "Q4": "data/20261208/S49G01N89_text-cast_Q4.json"
+    },
+    "lineup_stints_file": "data/20261208/S49G01N89_lineup-stints.json",
+    "lineup_stint_count": 26,
+    "lineup_issues_file": "data/20261208/S49G01N89_lineup-issues.json",
+    "lineup_issue_count": 0,
+    "unknown_events_file": "data/20261208/S49G01N89_unknown-events.json",
+    "unknown_event_count": 0
+  }
+]
