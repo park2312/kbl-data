@@ -1,0 +1,83 @@
+[
+  {
+    "gmkey": "S50G01N22",
+    "home": "LG",
+    "away": "상무",
+    "start": "1300",
+    "player_stat_file": "data/20261216/S50G01N22_player-stat.json",
+    "match_chart_file": "data/20261216/S50G01N22_match-chart.json",
+    "shot_log_file": "data/20261216/S50G01N22_shot-log.json",
+    "shot_attempt_count": 141,
+    "merged_shots_file": "data/20261216/S50G01N22_shots-merged.json",
+    "merged_shot_count": 141,
+    "shot_merge_issues_file": "data/20261216/S50G01N22_shot-merge-issues.json",
+    "shot_merge_issue_count": 0,
+    "text_cast_file": "data/20261216/S50G01N22_text-cast.json",
+    "text_cast_quarter_files": {
+      "Q1": "data/20261216/S50G01N22_text-cast_Q1.json",
+      "Q2": "data/20261216/S50G01N22_text-cast_Q2.json",
+      "Q3": "data/20261216/S50G01N22_text-cast_Q3.json",
+      "Q4": "data/20261216/S50G01N22_text-cast_Q4.json"
+    },
+    "lineup_stints_file": "data/20261216/S50G01N22_lineup-stints.json",
+    "lineup_stint_count": 20,
+    "lineup_issues_file": "data/20261216/S50G01N22_lineup-issues.json",
+    "lineup_issue_count": 0,
+    "unknown_events_file": "data/20261216/S50G01N22_unknown-events.json",
+    "unknown_event_count": 0
+  },
+  {
+    "gmkey": "S50G01N23",
+    "home": "삼성",
+    "away": "한국가스공사",
+    "start": "1500",
+    "player_stat_file": "data/20261216/S50G01N23_player-stat.json",
+    "match_chart_file": "data/20261216/S50G01N23_match-chart.json",
+    "shot_log_file": "data/20261216/S50G01N23_shot-log.json",
+    "shot_attempt_count": 124,
+    "merged_shots_file": "data/20261216/S50G01N23_shots-merged.json",
+    "merged_shot_count": 124,
+    "shot_merge_issues_file": "data/20261216/S50G01N23_shot-merge-issues.json",
+    "shot_merge_issue_count": 0,
+    "text_cast_file": "data/20261216/S50G01N23_text-cast.json",
+    "text_cast_quarter_files": {
+      "Q1": "data/20261216/S50G01N23_text-cast_Q1.json",
+      "Q2": "data/20261216/S50G01N23_text-cast_Q2.json",
+      "Q3": "data/20261216/S50G01N23_text-cast_Q3.json",
+      "Q4": "data/20261216/S50G01N23_text-cast_Q4.json"
+    },
+    "lineup_stints_file": "data/20261216/S50G01N23_lineup-stints.json",
+    "lineup_stint_count": 37,
+    "lineup_issues_file": "data/20261216/S50G01N23_lineup-issues.json",
+    "lineup_issue_count": 0,
+    "unknown_events_file": "data/20261216/S50G01N23_unknown-events.json",
+    "unknown_event_count": 0
+  },
+  {
+    "gmkey": "S49G01N101",
+    "home": "부산 KCC",
+    "away": "안양 정관장",
+    "start": "1900",
+    "player_stat_file": "data/20261216/S49G01N101_player-stat.json",
+    "match_chart_file": "data/20261216/S49G01N101_match-chart.json",
+    "shot_log_file": "data/20261216/S49G01N101_shot-log.json",
+    "shot_attempt_count": 137,
+    "merged_shots_file": "data/20261216/S49G01N101_shots-merged.json",
+    "merged_shot_count": 137,
+    "shot_merge_issues_file": "data/20261216/S49G01N101_shot-merge-issues.json",
+    "shot_merge_issue_count": 0,
+    "text_cast_file": "data/20261216/S49G01N101_text-cast.json",
+    "text_cast_quarter_files": {
+      "Q1": "data/20261216/S49G01N101_text-cast_Q1.json",
+      "Q2": "data/20261216/S49G01N101_text-cast_Q2.json",
+      "Q3": "data/20261216/S49G01N101_text-cast_Q3.json",
+      "Q4": "data/20261216/S49G01N101_text-cast_Q4.json"
+    },
+    "lineup_stints_file": "data/20261216/S49G01N101_lineup-stints.json",
+    "lineup_stint_count": 28,
+    "lineup_issues_file": "data/20261216/S49G01N101_lineup-issues.json",
+    "lineup_issue_count": 0,
+    "unknown_events_file": "data/20261216/S49G01N101_unknown-events.json",
+    "unknown_event_count": 0
+  }
+]
