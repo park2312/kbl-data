@@ -1,0 +1,51 @@
+[
+  {
+    "tcode": "10",
+    "pname": "다리우스 베즐리",
+    "q": "EQ1",
+    "pbp_attempts": 0,
+    "chart_attempts": 2
+  },
+  {
+    "tcode": "10",
+    "pname": "박무빈",
+    "q": "EQ1",
+    "pbp_attempts": 0,
+    "chart_attempts": 3
+  },
+  {
+    "tcode": "10",
+    "pname": "오마리 스펠맨",
+    "q": "EQ1",
+    "pbp_attempts": 0,
+    "chart_attempts": 2
+  },
+  {
+    "tcode": "35",
+    "pname": "이관희",
+    "q": "EQ1",
+    "pbp_attempts": 0,
+    "chart_attempts": 3
+  },
+  {
+    "tcode": "35",
+    "pname": "이근휘",
+    "q": "EQ1",
+    "pbp_attempts": 0,
+    "chart_attempts": 2
+  },
+  {
+    "tcode": "35",
+    "pname": "저스틴 구탕",
+    "q": "EQ1",
+    "pbp_attempts": 0,
+    "chart_attempts": 1
+  },
+  {
+    "tcode": "35",
+    "pname": "케렘 칸터",
+    "q": "EQ1",
+    "pbp_attempts": 0,
+    "chart_attempts": 2
+  }
+]
